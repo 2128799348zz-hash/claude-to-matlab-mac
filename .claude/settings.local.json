@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install *)",
+      "Bash(/opt/homebrew/bin/python3.12 *)",
+      "Read(//Applications/MATLAB_R2025b.app/extern/engines/python/**)",
+      "Bash(sudo /opt/homebrew/bin/python3.12 -m pip install .)",
+      "Bash(mkdir -p /Volumes/thinkplus/project/claude_to_mat/matlab_server /Volumes/thinkplus/project/claude_to_mat/scripts /Volumes/thinkplus/project/claude_to_mat/output /Volumes/thinkplus/project/claude_to_mat/.claude)",
+      "Bash(touch /Volumes/thinkplus/project/claude_to_mat/scripts/.gitkeep /Volumes/thinkplus/project/claude_to_mat/output/.gitkeep)",
+      "Bash(diskutil info *)",
+      "Read(//Users/tsubaki/.claude/**)",
+      "Bash(claude mcp *)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('mcpServers',{}\\), indent=2\\)\\)\")",
+      "Bash(python3 *)",
+      "Bash(git init *)",
+      "Bash(gh auth *)",
+      "Bash(git add *)",
+      "Bash(gh repo *)",
+      "Bash(git commit -m 'Initial commit: Claude-MATLAB MCP Server project *)"
+    ]
+  }
+}
